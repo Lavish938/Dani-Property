@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dani Property | Premier Property Dealing</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="glass-nav" id="main-nav">
+      <div class="nav-inner">
+        <div class="nav-logo" onclick="navigateTo('home')">
+          <div class="logo-icon"><i data-lucide="home"></i></div>
+          <span class="logo-text">Dani<span class="logo-accent"> Property</span></span>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+          <a href="javascript:void(0)" onclick="navigateTo('home')" data-page="home">Home</a>
+          <a href="javascript:void(0)" onclick="navigateTo('properties')" data-page="properties">Properties</a>
+          <a href="javascript:void(0)" onclick="navigateTo('contact')" data-page="contact">Contact</a>
+          <div id="nav-admin-links"></div>
+        </div>
+
+        <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu hidden">
+        <a href="javascript:void(0)" onclick="navigateTo('home')" data-page="home">Home</a>
+        <a href="javascript:void(0)" onclick="navigateTo('properties')" data-page="properties">Properties</a>
+        <a href="javascript:void(0)" onclick="navigateTo('contact')" data-page="contact">Contact</a>
+        <div id="mobile-admin-links"></div>
+      </div>
+    </nav>
+
+    <!-- Content Area -->
+    <main id="app-content" style="padding-top:72px;"></main>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+      <span class="whatsapp-tooltip">Chat With Dealer</span>
+      <a href="https://wa.me/918955851946" target="_blank" rel="noopener" aria-label="Chat with dealer on WhatsApp" class="whatsapp-btn">
+        <i data-lucide="message-circle"></i>
+      </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <div class="logo-icon small"><i data-lucide="home"></i></div>
+          <span class="logo-text">Dani Property</span>
+        </div>
+        <p class="footer-tagline">Providing premium real estate services with transparency and excellence since 2010.</p>
+        <p class="footer-copy">© <span id="footer-year"></span> Dani Property. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Global Modal -->
+    <div id="modal" class="modal-backdrop hidden">
+      <div class="modal-overlay" onclick="closeModal()"></div>
+      <div id="modal-content" class="modal-box"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
